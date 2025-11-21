@@ -1,0 +1,21 @@
+.links {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100vw;
+  height: 11dvh;
+  margin: 0;
+  padding: 0;
+  background-color: #205936;
+}
+.link {
+  color: white;
+  padding: 2%;
+  margin: 0;
+}
+.links h1 {
+  color: white;
+}
+.link:hover {
+  background-color: #174127;
+}
